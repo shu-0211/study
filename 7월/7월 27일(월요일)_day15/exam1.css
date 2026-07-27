@@ -1,0 +1,28 @@
+.basicTable{ border: 1px solid black; width: 500px;}
+.basicTable th, .basicTable td{
+    border: 1px solid black;
+    padding: 5px;
+}
+
+.basicTable td:nth-child(1){
+    background-color: aqua;
+}
+
+.basicTable td:nth-child(3){background-color: beige;}
+
+.basicTable td[colspan]{text-align:  right;}
+
+.styleTable{
+    width: 700px;
+    border-collapse: collapse;
+}
+
+.styleTable th , .styleTable td{ border:  1px solid black;}
+
+.styleTable > tbody > tr:nth-of-type(odd){
+    background-color: #EEEEEE;
+}
+
+.styleTable > tbody > tr:hover{
+    background-color:  gray; color: white;
+}
